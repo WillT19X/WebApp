@@ -1,3 +1,5 @@
+<html>
+
 <head>
 
   <meta charset="UTF-8">
@@ -18,8 +20,8 @@
 
     <ul>
 
-      <li><a href='index.html' class="nav-link">Home |</a></li>
-      <li><a href='another.html' class="nav-link">Another |</a></li>
+      <li><a href= "{{ url_for('home') }}"  class="nav-link">Home</a></li>
+      <li><a href='{{ url_for("another") }}' class="nav-link">Another</a></li>
       
 
     </ul>
@@ -39,6 +41,6 @@
 
 
 </body>
-
+<footer> <p> Will, 2026</p></footer>
 </html>
 
